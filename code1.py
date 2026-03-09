@@ -12,5 +12,5 @@ for q, a in questions.items():
     else:
         print("Неправильно")
 print(f'Ваш результат {score} из {len(questions)}')
-
+print()
 
